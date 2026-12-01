@@ -1,0 +1,10 @@
+app-title = Launch Control
+connected = Connected
+disconnected = Disconnected
+not-available = n/a
+no-keyboards = No keyboards found
+speed = Speed
+brightness = Brightness
+speed-unsupported = Speed not supported on this device
+brightness-unsupported = Brightness not supported on this device
+modes-unsupported = LED modes not supported on this device

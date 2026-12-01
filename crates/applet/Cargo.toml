@@ -1,0 +1,28 @@
+[package]
+name = "cosmic-applet-launch-control"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0"
+rust-version = "1.80"
+
+[dependencies]
+launch-control-protocol = { path = "../protocol" }
+i18n-embed-fl = "0.10.1"
+rust-embed = "8.14.0"
+tokio = { version = "1.54.1", features = ["full"] }
+zbus = { version = "5.11", default-features = false, features = ["tokio"] }
+
+[dependencies.libcosmic]
+git = "https://github.com/pop-os/libcosmic.git"
+default-features = false
+features = ["applet", "tokio", "wayland"]
+
+[dependencies.i18n-embed]
+version = "0.16"
+features = ["fluent-system", "desktop-requester"]
+
+# Uncomment to test a locally-cloned libcosmic
+# [patch.'https://github.com/pop-os/libcosmic']
+# libcosmic = { path = "../libcosmic" }
+# cosmic-config = { path = "../libcosmic/cosmic-config" }
+# cosmic-theme = { path = "../libcosmic/cosmic-theme" }

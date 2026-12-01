@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=COSMIC Applet Launch Control
+Exec=cosmic-applet-launch-control
+Terminal=false
+Type=Application
+StartupNotify=true
+Icon=com.erinxocon.LaunchControlApplet
+Categories=COSMIC;Utility;
+Keywords=COSMIC;
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicHoverPopup=Auto

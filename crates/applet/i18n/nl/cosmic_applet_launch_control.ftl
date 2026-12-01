@@ -1,0 +1,10 @@
+app-title = Launch Control
+connected = Verbonden
+disconnected = Niet verbonden
+not-available = n.v.t.
+no-keyboards = Geen toetsenborden gevonden
+speed = Snelheid
+brightness = Helderheid
+speed-unsupported = Snelheid wordt niet ondersteund op dit apparaat
+brightness-unsupported = Helderheid wordt niet ondersteund op dit apparaat
+modes-unsupported = LED-modi worden niet ondersteund op dit apparaat

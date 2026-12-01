@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC
+ "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<!--
+  NOTE: the daemon does not call CheckAuthorization yet. This policy is
+  installed ahead of that work; until then, access is governed only by the
+  D-Bus system bus policy.
+-->
+<policyconfig>
+  <vendor>Erin O'Connell</vendor>
+
+  <action id="com.erinxocon.launch-control.set-led-mode">
+    <description>Change the Launch keyboard LED mode</description>
+    <message>Authentication is required to change the keyboard LED mode</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+  </action>
+
+  <action id="com.erinxocon.launch-control.save">
+    <description>Persist the Launch keyboard LED settings</description>
+    <message>Authentication is required to save the keyboard LED settings</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+  </action>
+</policyconfig>

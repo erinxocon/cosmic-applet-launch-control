@@ -1,0 +1,17 @@
+[package]
+name = "launch-control-protocol"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0"
+rust-version = "1.80"
+description = "Shared protocol types for the Launch Control daemon and its clients"
+
+[dependencies]
+serde = { version = "1.0.229", features = ["derive"] }
+serde_repr = "0.1.21"
+strum = { version = "0.28", features = ["derive"] }
+thiserror = "2.0.21"
+zvariant = "5"
+
+[dev-dependencies]
+serde_json = "1"
