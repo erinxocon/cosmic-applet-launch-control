@@ -1,0 +1,15 @@
+[Unit]
+Description=Launch Control D-Bus service
+Documentation=https://github.com/erinxocon/cosmic-applet-launch-control
+After=dbus.service
+
+[Service]
+Type=dbus
+BusName=com.erinxocon.LaunchControl1
+ExecStart=/usr/libexec/launch-control-daemon
+# Keep zbus's INFO-level instrumentation out of the journal; keep our own logs.
+Environment=RUST_LOG=warn,launch_control_daemon=info
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

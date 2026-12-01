@@ -1,0 +1,20 @@
+[package]
+name = "launch-control-daemon"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0"
+rust-version = "1.80"
+description = "Privileged D-Bus service for controlling System76 keyboard LEDs"
+
+[dependencies]
+launch-control-protocol = { path = "../protocol" }
+hidapi = { version = "1.5.0", default-features = false, features = ["linux-shared-hidraw"] }
+system76_ectool = { version = "0.3.8", default-features = false, features = ["std", "hidapi"] }
+tokio = { version = "1.54.1", features = ["full"] }
+tokio-udev = "0.10.1"
+futures = "0.3.34"
+zbus = { version = "5.11", default-features = false, features = ["tokio"] }
+zvariant = "5"
+serde = { version = "1.0.229", features = ["derive"] }
+log = "0.4.35"
+env_logger = "0.11.12"

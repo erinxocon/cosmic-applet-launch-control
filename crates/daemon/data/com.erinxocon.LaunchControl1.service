@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=com.erinxocon.LaunchControl1
+Exec=/usr/libexec/launch-control-daemon
+SystemdService=launch-control-daemon.service
