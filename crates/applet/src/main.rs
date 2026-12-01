@@ -1,11 +1,9 @@
 // SPDX-License-Identifier: GPL-3.0-only
 
-use app::LaunchControl;
 /// The `app` module is used by convention to indicate the main component of our application.
 mod app;
-mod device_listener;
-mod launch;
-mod localization;
+mod dbus;
+mod i18n;
 
 /// The `cosmic::app::run()` function is the starting point of your application.
 /// It takes two arguments:
@@ -13,5 +11,8 @@ mod localization;
 /// - `()` is the flags that your app needs to use before it starts.
 ///  If your app does not need any flags, you can pass in `()`.
 fn main() -> cosmic::iced::Result {
-    cosmic::applet::run::<LaunchControl>(())
+    let requested_languages = i18n_embed::DesktopLanguageRequester::requested_languages();
+    i18n::init(&requested_languages);
+
+    cosmic::applet::run::<app::LaunchControl>(())
 }
